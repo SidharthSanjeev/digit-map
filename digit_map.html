@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a006894974a37177f989a9a6d09df016 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a006894974a37177f989a9a6d09df016" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a006894974a37177f989a9a6d09df016 = L.map(
+                "map_a006894974a37177f989a9a6d09df016",
+                {
+                    center: [54.5, -3.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7b5ad9c004e0f99899a4e7de04189c21 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7b5ad9c004e0f99899a4e7de04189c21.addTo(map_a006894974a37177f989a9a6d09df016);
+        
+    
+            var marker_7a69b93197fb325b4028c7f92a754b00 = L.marker(
+                [51.4736, -0.0899],
+                {
+}
+            ).addTo(map_a006894974a37177f989a9a6d09df016);
+        
+    
+            var icon_9fc26723a5bfda9b45abd2c0bd9dcdbf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f58dbc5c06e06b31857e7078f9c60e9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_72d0a2d579ed8793113cb2b600be1a95 = $(`<div id="html_72d0a2d579ed8793113cb2b600be1a95" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 280px;">         <h4 style="color: #1F4E79; margin-bottom: 5px;">GLAD study (Genetic links to Anxiety and Depression)</h4>         <hr style="margin: 4px 0;">         <p><b>Institution:</b> NIHR Bioresource / King's College London</p>         <p><b>Conditions:</b> Anxiety, Depression (Major Depressive Disorder)</p>         <p><b>Data Types:</b> Genomic (Through Saliva Kit), Clinical/EHR, Questionnaires, Demographic, Medication History. Planned ahead: biomarker analysis, speech-based AI, wearable devices and medical records</p>         <p><b>Sample Size:</b> 79,831 signed up, 34,000 + returned DNA samples (2023) - (Aim - 40,000 with anxiety and depression - 10,000 control) - 2026 - Additional 12,000 severe MDD participants</p>         <p><b>Status:</b> Ongoing</p>         <p><b>Commercial Partnership:</b> Not sure</p>     </div>     </div>`)[0];
+                popup_3f58dbc5c06e06b31857e7078f9c60e9.setContent(html_72d0a2d579ed8793113cb2b600be1a95);
+            
+        
+
+        marker_7a69b93197fb325b4028c7f92a754b00.bindPopup(popup_3f58dbc5c06e06b31857e7078f9c60e9)
+        ;
+
+        
+    
+    
+            marker_7a69b93197fb325b4028c7f92a754b00.bindTooltip(
+                `<div>
+                     GLAD study (Genetic links to Anxiety and Depression)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7a69b93197fb325b4028c7f92a754b00.setIcon(icon_9fc26723a5bfda9b45abd2c0bd9dcdbf);
+            
+    
+            var marker_4a166a189858e00c94153712870e6160 = L.marker(
+                [51.6214, -3.9436],
+                {
+}
+            ).addTo(map_a006894974a37177f989a9a6d09df016);
+        
+    
+            var icon_74e92cf8737f4c034535ca5522f10fac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2c2d3d0d6d91bb7b617817d2bb9f2ff = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ae0d1d5635a12d1e3c100856b68d719d = $(`<div id="html_ae0d1d5635a12d1e3c100856b68d719d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 280px;">         <h4 style="color: #1F4E79; margin-bottom: 5px;">DATAMIND</h4>         <hr style="margin: 4px 0;">         <p><b>Institution:</b> Medical Research Council (MRC) funded / UK-wide consortium</p>         <p><b>Conditions:</b> Multiple mental health conditions have to confirm</p>         <p><b>Data Types:</b> Clinical/ EHR, Genomic (psychiatric genetics studies), Administrative, Imaging, NLP processed clinical text, demographic, wearables (planned)</p>         <p><b>Sample Size:</b> Multiple linked datasets, will vary according to dataset</p>         <p><b>Status:</b> Fixed and Ongoing</p>         <p><b>Commercial Partnership:</b> Yes</p>     </div>     </div>`)[0];
+                popup_d2c2d3d0d6d91bb7b617817d2bb9f2ff.setContent(html_ae0d1d5635a12d1e3c100856b68d719d);
+            
+        
+
+        marker_4a166a189858e00c94153712870e6160.bindPopup(popup_d2c2d3d0d6d91bb7b617817d2bb9f2ff)
+        ;
+
+        
+    
+    
+            marker_4a166a189858e00c94153712870e6160.bindTooltip(
+                `<div>
+                     DATAMIND
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4a166a189858e00c94153712870e6160.setIcon(icon_74e92cf8737f4c034535ca5522f10fac);
+            
+    
+            var marker_41764c38cc6884013e2a363ad533602c = L.marker(
+                [51.4679, -0.0888],
+                {
+}
+            ).addTo(map_a006894974a37177f989a9a6d09df016);
+        
+    
+            var icon_9577455be45c77d881f66de74d1b056a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b23a356a6f4470fc13ecfaf47d3e435f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_235371c39a17aa3eb691e1f9e73d70f4 = $(`<div id="html_235371c39a17aa3eb691e1f9e73d70f4" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 280px;">         <h4 style="color: #1F4E79; margin-bottom: 5px;">CRIS (linked to DATAMIND)</h4>         <hr style="margin: 4px 0;">         <p><b>Institution:</b> NIHR / Maudsley Biomedical Research Centre</p>         <p><b>Conditions:</b> Multiple mental health conditions. 2016 paper - schizophrenia, mood disorders, substance abuse, neurotic disorders, childhood disorders, organic disorders.</p>         <p><b>Data Types:</b> Clinical/EHR, NLP processed clinical text, administrative, demographic</p>         <p><b>Sample Size:</b> As of March 2024 - 684,000</p>         <p><b>Status:</b> Ongoing</p>         <p><b>Commercial Partnership:</b> Yes</p>     </div>     </div>`)[0];
+                popup_b23a356a6f4470fc13ecfaf47d3e435f.setContent(html_235371c39a17aa3eb691e1f9e73d70f4);
+            
+        
+
+        marker_41764c38cc6884013e2a363ad533602c.bindPopup(popup_b23a356a6f4470fc13ecfaf47d3e435f)
+        ;
+
+        
+    
+    
+            marker_41764c38cc6884013e2a363ad533602c.bindTooltip(
+                `<div>
+                     CRIS (linked to DATAMIND)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_41764c38cc6884013e2a363ad533602c.setIcon(icon_9577455be45c77d881f66de74d1b056a);
+            
+    
+            var marker_b1bbc674680aaf28f43d23666a4c100a = L.marker(
+                [53.4808, -2.2426],
+                {
+}
+            ).addTo(map_a006894974a37177f989a9a6d09df016);
+        
+    
+            var icon_fa709a052a3abdb602243ab6188e797a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c67b7f888be6ab696c6ec6e77a445ae5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_06cc9b007e25178d2fe39740440c2357 = $(`<div id="html_06cc9b007e25178d2fe39740440c2357" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 280px;">         <h4 style="color: #1F4E79; margin-bottom: 5px;">Our Future Health</h4>         <hr style="margin: 4px 0;">         <p><b>Institution:</b> Our Future Health (UK charity/company)</p>         <p><b>Conditions:</b> Broad health but mentions dementia, depression and anxiety</p>         <p><b>Data Types:</b> Genomic (775k), Clinical measurements (1.45m), NHS records (1.69m linked), demographicl.</p>         <p><b>Sample Size:</b> 1.9  million questionnaires as of Dec 2025; 5 million target</p>         <p><b>Status:</b> Ongoing</p>         <p><b>Commercial Partnership:</b> Yes</p>     </div>     </div>`)[0];
+                popup_c67b7f888be6ab696c6ec6e77a445ae5.setContent(html_06cc9b007e25178d2fe39740440c2357);
+            
+        
+
+        marker_b1bbc674680aaf28f43d23666a4c100a.bindPopup(popup_c67b7f888be6ab696c6ec6e77a445ae5)
+        ;
+
+        
+    
+    
+            marker_b1bbc674680aaf28f43d23666a4c100a.bindTooltip(
+                `<div>
+                     Our Future Health
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b1bbc674680aaf28f43d23666a4c100a.setIcon(icon_fa709a052a3abdb602243ab6188e797a);
+            
+    
+            var marker_762228c16b0b34b33e96746b137f4720 = L.marker(
+                [52.2053, 0.1218],
+                {
+}
+            ).addTo(map_a006894974a37177f989a9a6d09df016);
+        
+    
+            var icon_d755f262fa88bfe79272c84aae6ecf83 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3cc35abd426d119a36a3b2c7588123f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3c5277f2cab2fb9977702132c3681514 = $(`<div id="html_3c5277f2cab2fb9977702132c3681514" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 280px;">         <h4 style="color: #1F4E79; margin-bottom: 5px;">Early Psychosis Cohort</h4>         <hr style="margin: 4px 0;">         <p><b>Institution:</b> NIHR MH-TRC Mission</p>         <p><b>Conditions:</b> Early psychosis</p>         <p><b>Data Types:</b> Genomic, Biomarkers, clinical/HER, Digital/Mobile (patient-reported symptoms), Psychological assessments, social data</p>         <p><b>Sample Size:</b> nan</p>         <p><b>Status:</b> Ongoing</p>         <p><b>Commercial Partnership:</b> Not sure</p>     </div>     </div>`)[0];
+                popup_b3cc35abd426d119a36a3b2c7588123f.setContent(html_3c5277f2cab2fb9977702132c3681514);
+            
+        
+
+        marker_762228c16b0b34b33e96746b137f4720.bindPopup(popup_b3cc35abd426d119a36a3b2c7588123f)
+        ;
+
+        
+    
+    
+            marker_762228c16b0b34b33e96746b137f4720.bindTooltip(
+                `<div>
+                     Early Psychosis Cohort
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_762228c16b0b34b33e96746b137f4720.setIcon(icon_d755f262fa88bfe79272c84aae6ecf83);
+            
+    
+            var marker_8b9fb453cc57f8c0f774a86283e80297 = L.marker(
+                [51.7548, -1.2544],
+                {
+}
+            ).addTo(map_a006894974a37177f989a9a6d09df016);
+        
+    
+            var icon_aee1d85504f8a3d3647c744b85d41b54 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_154bbf645aef9b859de942485a6a0ee3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_293476c4e847d5d06612a6503357bbbb = $(`<div id="html_293476c4e847d5d06612a6503357bbbb" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 280px;">         <h4 style="color: #1F4E79; margin-bottom: 5px;">Mood disorders</h4>         <hr style="margin: 4px 0;">         <p><b>Institution:</b> NIHR MH-TRC Mission</p>         <p><b>Conditions:</b> Treatment Resistent Depression (TRD) and Difficult to Treat Depression (DTD)</p>         <p><b>Data Types:</b> nan</p>         <p><b>Sample Size:</b> nan</p>         <p><b>Status:</b> Ongoing</p>         <p><b>Commercial Partnership:</b> Not sure</p>     </div>     </div>`)[0];
+                popup_154bbf645aef9b859de942485a6a0ee3.setContent(html_293476c4e847d5d06612a6503357bbbb);
+            
+        
+
+        marker_8b9fb453cc57f8c0f774a86283e80297.bindPopup(popup_154bbf645aef9b859de942485a6a0ee3)
+        ;
+
+        
+    
+    
+            marker_8b9fb453cc57f8c0f774a86283e80297.bindTooltip(
+                `<div>
+                     Mood disorders
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8b9fb453cc57f8c0f774a86283e80297.setIcon(icon_aee1d85504f8a3d3647c744b85d41b54);
+            
+</script>
+</html>
